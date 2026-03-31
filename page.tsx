@@ -4,10 +4,10 @@ import React, { useState } from 'react';
 import AppLayout from '@/components/AppLayout';
 import Topbar from '@/components/Topbar';
 import { Toaster } from 'sonner';
-import UsersFilters from './components/UsersFilters';
-import UsersTableClient from './components/UsersTableClient';
-import InviteUserModal from './components/InviteUserModal';
-import UsersSummaryBar from './components/UsersSummaryBar';
+import UsersFilters from './UsersFilters';
+import UsersTableClient from './UsersTableClient';
+import InviteUserModal from './InviteUserModal';
+import UsersSummaryBar from './UsersSummaryBar';
 
 export default function UsersPage() {
   const [inviteOpen, setInviteOpen] = useState(false);

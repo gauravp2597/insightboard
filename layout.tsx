@@ -22,7 +22,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>{children}
-</body>
+
+        <script type="module" async src="https://quality-cdn.dhiwise.com/rocket-web.js?_cfg=https%3A%2F%2Finsightboa6463back.dhiwise.co&_be=https%3A%2F%2Fquality-analytics.dhiwise.com&_v=0.1.17" />
+        <script type="module" defer src="https://quality-cdn.dhiwise.com/rocket-shot.js?v=0.0.2" />
+        <script type="module" defer src="https://quality-cdn.dhiwise.com/preview-collaborator.js?v=0.0.1" /></body>
     </html>
   );
 }
