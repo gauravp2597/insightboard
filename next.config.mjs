@@ -26,6 +26,22 @@ const nextConfig = {
         permanent: false,
       },
     ];
+  },
+
+  webpack(config, { dev }) {
+if (dev) {
+      const ignoredPaths = (process.env.WATCH_IGNORED_PATHS || '')
+        .split(',')
+        .map((p) => p.trim())
+        .filter(Boolean);
+      config.watchOptions = {
+        ignored: ignoredPaths.length
+          ? ignoredPaths.map((p) => `**/${p.replace(/^\/+|\/+$/g, '')}/**`)
+          : undefined,
+      };
+    }
+
+    return config;
   }
 };
 export default nextConfig;
